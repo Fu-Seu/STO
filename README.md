@@ -318,6 +318,7 @@ A consistently formatted PDF version containing the same results is available [h
     </tr>
   </tbody>
 </table>
+
 ## References
 
 [1] Daniel Holden, Taku Komura, and Jun Saito. Phase-functioned neural networks for character control. *ACM Transactions on Graphics*, 36(4): 1–13, 2017.

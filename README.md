@@ -137,7 +137,7 @@ A consistently formatted PDF version containing the same results is available [h
 *Note: Δ = STO − Baseline; negative values indicate improvement.*
 
 
-**Temporal continuity (34BD, 3823).** We add three rotation-domain metrics: joint angular-velocity variation (JAVV), joint angular-acceleration variation (JAAV), and boundary discontinuity error (BDE). Compared with removing the temporal constraints, the full method achieves mean reductions of 34.26%, 31.05%, and 20.03% in JAVV, JAAV, and BDE, respectively, supporting improved temporal smoothness and boundary continuity.
+**Temporal continuity (34BD, 3823).** We add three rotation-domain metrics: joint angular-velocity variation (JAVV), joint angular-acceleration variation (JAAV), and boundary discontinuity error (BDE). Compared with removing the temporal constraints, the full method achieves mean reductions of 34.26%, 31.05%, and 20.62% in JAVV, JAAV, and BDE, respectively, supporting improved temporal smoothness and boundary continuity.
 
 <p align="center">Table 3. Temporal-loss ablations on full-dataset.</p>
 

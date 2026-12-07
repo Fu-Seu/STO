@@ -102,13 +102,13 @@ A consistently formatted PDF version containing the same results is available [h
       <td align="center">0.021</td>
     </tr>
     <tr>
-      <td align="center">DynaIP</td>
+      <td align="center">DynaIP*</td>
       <td align="center">Ang Err (°)</td>
       <td align="center">−0.21 [−0.28, −0.14]</td>
       <td align="center">0.021</td>
     </tr>
     <tr>
-      <td align="center">DynaIP</td>
+      <td align="center">DynaIP*</td>
       <td align="center">Pos Err (cm)</td>
       <td align="center">−0.46 [−0.58, −0.29]</td>
       <td align="center">0.021</td>
@@ -120,13 +120,13 @@ A consistently formatted PDF version containing the same results is available [h
       <td align="center">0.021</td>
     </tr>
     <tr>
-      <td align="center">ProbIP</td>
+      <td align="center">ProbIP*</td>
       <td align="center">Ang Err (°)</td>
       <td align="center">−0.23 [−0.29, −0.15]</td>
       <td align="center">0.021</td>
     </tr>
     <tr>
-      <td align="center">ProbIP</td>
+      <td align="center">ProbIP*</td>
       <td align="center">Pos Err (cm)</td>
       <td align="center">−0.49 [−0.62, −0.32]</td>
       <td align="center">0.021</td>

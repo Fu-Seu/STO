@@ -145,9 +145,9 @@ A consistently formatted PDF version containing the same results is available [h
   <thead>
     <tr>
       <th align="center">Variant</th>
-      <th align="center">JAVV（°/s²）</th>
-      <th align="center">JAAV（10³ °/s³）</th>
-      <th align="center">BDE（°）</th>
+      <th align="center">JAVV (°/s²) ↓</th>
+      <th align="center">JAAV (10³ °/s³) ↓</th>
+      <th align="center">BDE (°) ↓</th>
     </tr>
   </thead>
   <tbody>

@@ -191,7 +191,7 @@ A consistently formatted PDF version containing the same results is available [h
 </table>
 
 
-**Semantic automation (34BD).** Multichannel IMU time series require dedicated alignment with language. Existing vision-LLMs are not directly applicable, leaving semantic automation as future work.
+**Semantic automation (34BD).** STO supports all semantically annotated sparse-IMU sequences and improves cross-domain generalization of different backbones. Its pipeline covers all input sequences.
 
 
 

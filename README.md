@@ -137,7 +137,7 @@ A consistently formatted PDF version containing the same results is available [h
 *Note: Δ = STO − Baseline; negative values indicate improvement.*
 
 
-**Temporal continuity (34BD, 3823).** We add three rotation-domain metrics: joint angular-velocity variation (JAVV), joint angular-acceleration variation (JAAV), and boundary discontinuity error (BDE). Compared with removing the temporal constraints, the full method achieves mean reductions of 34.26%, 31.05%, and 20.62% in JAVV, JAAV, and BDE, respectively, supporting improved temporal smoothness and boundary continuity.
+**Temporal continuity metrics and ablation (34BD, 3823).** We add three rotation-domain metrics: joint angular-velocity variation (JAVV), joint angular-acceleration variation (JAAV), and boundary discontinuity error (BDE). Compared with removing the temporal constraints, the full method achieves mean reductions of 34.26%, 31.05%, and 20.62% in JAVV, JAAV, and BDE, respectively, supporting improved temporal smoothness and boundary continuity.
 
 <p align="center">Table 3. Temporal-loss ablations on full-dataset.</p>
 
@@ -195,7 +195,7 @@ A consistently formatted PDF version containing the same results is available [h
 
 
 
-**Reference generation (34BD, 3823).** Simple templates require manually defined joint angles and motion rules for each action, whereas MotionCLIP generates references directly from text. These references initialize inertial optimization to reduce the risk of poor local solutions. Table 4 compares single-stage optimization (without semantic priors) against STO, demonstrating the effectiveness of MotionCLIP.
+**First-stage ablation (34BD, 3823).** Simple templates require manually defined joint angles and motion rules for each action, whereas MotionCLIP generates references directly from text. These references initialize inertial optimization to reduce the risk of poor local solutions. Table 4 compares single-stage optimization (without semantic priors) against STO, demonstrating the effectiveness of MotionCLIP.
 
 <p align="center">Table 4. Comparison of STO and single-stage optimization.</p>
 
@@ -266,7 +266,7 @@ A consistently formatted PDF version containing the same results is available [h
 
 
 
-**Experimental details (34BD, 3823)** Table 6 reports sequence counts and Stage-I activation rates by dataset, showing a higher fraction selected for semantic correction in unseen datasets. AnDy and CIP contain 165/30 and 243/45 training/test sequences, respectively, with no subject overlap. References use target-pose holding, uniform resampling, tiling, or phase matching against the initial prediction. Stage-II-only sequences use temporal losses over the entire sequence, with smoothness, boundary-velocity, and boundary-acceleration weights of (0.03, 0.05, 0.03).
+**Details (34BD, 3823)** Table 6 reports sequence counts and Stage-I activation rates by dataset, showing a higher fraction selected for semantic correction in unseen datasets. AnDy and CIP contain 165/30 and 243/45 training/test sequences, respectively, with no subject overlap. References use target-pose holding, uniform resampling, tiling, or phase matching against the initial prediction. Stage-II-only sequences use temporal losses over the entire sequence, with smoothness, boundary-velocity, and boundary-acceleration weights of (0.03, 0.05, 0.03).
 
 <p align="center">Table 6. Statistics of Stage I Activation across Datasets.</p>
 
